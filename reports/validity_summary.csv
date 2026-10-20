@@ -1,0 +1,17 @@
+Plant,Check,Anomalous_Count,Percent_Affected,Decision
+Plant 1,Negative DC Power,0,0.0,Passed: No negative values.
+Plant 1,Negative AC Power,0,0.0,Passed: No negative values.
+Plant 1,Negative Weather Readings,0,0.0,Passed: No negative weather variables.
+Plant 1,Daytime Range (Hours 06:00 to 18:45),0,0.0,Confirmed: Daytime only (6:00 to 18:45). No night rows.
+Plant 1,DC_POWER == 0,0,0.0,Confirmed: DC_POWER is strictly > 0 for all rows (no zero generation).
+Plant 1,AC_POWER > DC_POWER (raw),0,0.0,Passed (0 rows)
+Plant 1,IRRADIATION == 0 and DC_POWER > 100,0,0.0,Passed: No high generation under zero solar irradiance.
+Plant 1,Flat-lined / Stuck consecutive DC readings (>10 kW),1,0.0027156939956005754,Benign: Only 1 isolated consecutive repeat point observed. No persistent frozen telemetry.
+Plant 2,Negative DC Power,0,0.0,Passed: No negative values.
+Plant 2,Negative AC Power,0,0.0,Passed: No negative values.
+Plant 2,Negative Weather Readings,0,0.0,Passed: No negative weather variables.
+Plant 2,Daytime Range (Hours 05:00 to 18:45),0,0.0,Confirmed: Daytime only (5:00 to 18:45). No night rows.
+Plant 2,DC_POWER == 0,0,0.0,Confirmed: DC_POWER is strictly > 0 for all rows (no zero generation).
+Plant 2,AC_POWER > DC_POWER (raw),18,0.056211354693648116,"18 rows in Plant 2 where AC exceeds DC by tiny sensor margin (~2.6 kW, 0.4% discrepancy) on 2020-06-14 08:30. Kept: physical sensor measurement tolerance."
+Plant 2,IRRADIATION == 0 and DC_POWER > 100,0,0.0,Passed: No high generation under zero solar irradiance.
+Plant 2,Flat-lined / Stuck consecutive DC readings (>10 kW),1,0.003122853038536007,Benign: Only 1 isolated consecutive repeat point observed. No persistent frozen telemetry.
