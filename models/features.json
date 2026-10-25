@@ -1,0 +1,18 @@
+{
+  "features": [
+    "IRRADIATION",
+    "AMBIENT_TEMPERATURE",
+    "MODULE_TEMPERATURE",
+    "TEMP_DIFF",
+    "IRR_X_MOD_TEMP",
+    "hour",
+    "minute",
+    "day_of_year",
+    "hour_sin",
+    "hour_cos",
+    "PLANT_ID_CODE",
+    "SOURCE_KEY_CODE"
+  ],
+  "target": "DC_POWER_CORRECTED",
+  "raw_target": "DC_POWER"
+}

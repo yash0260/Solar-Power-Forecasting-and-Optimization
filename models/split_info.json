@@ -1,0 +1,25 @@
+{
+  "total_days": 34,
+  "train": {
+    "num_days": 24,
+    "start_date": "2020-05-15",
+    "end_date": "2020-06-07",
+    "row_count": 47463,
+    "percentage": 68.94182584065655
+  },
+  "val": {
+    "num_days": 5,
+    "start_date": "2020-06-08",
+    "end_date": "2020-06-12",
+    "row_count": 10674,
+    "percentage": 15.504393928389861
+  },
+  "test": {
+    "num_days": 5,
+    "start_date": "2020-06-13",
+    "end_date": "2020-06-17",
+    "row_count": 10708,
+    "percentage": 15.553780230953592
+  },
+  "run_mode": "full"
+}
