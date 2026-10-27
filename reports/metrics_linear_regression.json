@@ -1,0 +1,28 @@
+{
+  "model_name": "Linear Regression",
+  "run_mode": "full",
+  "features": [
+    "IRRADIATION",
+    "AMBIENT_TEMPERATURE",
+    "MODULE_TEMPERATURE",
+    "TEMP_DIFF",
+    "IRR_X_MOD_TEMP",
+    "hour",
+    "minute",
+    "day_of_year",
+    "hour_sin",
+    "hour_cos",
+    "PLANT_ID_CODE",
+    "SOURCE_KEY_CODE"
+  ],
+  "validation_metrics": {
+    "mae": 46.84132766634214,
+    "rmse": 85.85689367084345,
+    "r2": 0.9395197110702939
+  },
+  "test_metrics": {
+    "mae": 49.157175698608725,
+    "rmse": 98.89453957458423,
+    "r2": 0.9176488077435709
+  }
+}

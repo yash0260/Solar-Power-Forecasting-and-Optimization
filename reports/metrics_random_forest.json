@@ -1,0 +1,33 @@
+{
+  "model_name": "Random Forest",
+  "run_mode": "full",
+  "best_params": {
+    "n_estimators": 100,
+    "max_depth": 12,
+    "min_samples_split": 5
+  },
+  "features": [
+    "IRRADIATION",
+    "AMBIENT_TEMPERATURE",
+    "MODULE_TEMPERATURE",
+    "TEMP_DIFF",
+    "IRR_X_MOD_TEMP",
+    "hour",
+    "minute",
+    "day_of_year",
+    "hour_sin",
+    "hour_cos",
+    "PLANT_ID_CODE",
+    "SOURCE_KEY_CODE"
+  ],
+  "validation_metrics": {
+    "mae": 49.02863088129304,
+    "rmse": 103.18862720142614,
+    "r2": 0.912637071491898
+  },
+  "test_metrics": {
+    "mae": 46.25575758876392,
+    "rmse": 103.56166252106127,
+    "r2": 0.9096926095570111
+  }
+}
