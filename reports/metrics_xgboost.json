@@ -1,0 +1,35 @@
+{
+  "model_name": "XGBoost",
+  "run_mode": "full",
+  "best_params": {
+    "n_estimators": 200,
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "subsample": 0.8,
+    "colsample_bytree": 0.85
+  },
+  "features": [
+    "IRRADIATION",
+    "AMBIENT_TEMPERATURE",
+    "MODULE_TEMPERATURE",
+    "TEMP_DIFF",
+    "IRR_X_MOD_TEMP",
+    "hour",
+    "minute",
+    "day_of_year",
+    "hour_sin",
+    "hour_cos",
+    "PLANT_ID_CODE",
+    "SOURCE_KEY_CODE"
+  ],
+  "validation_metrics": {
+    "mae": 45.034186610986666,
+    "rmse": 88.7429302050695,
+    "r2": 0.9353853429804566
+  },
+  "test_metrics": {
+    "mae": 48.083005620180366,
+    "rmse": 106.871778711131,
+    "r2": 0.9038274036787101
+  }
+}
