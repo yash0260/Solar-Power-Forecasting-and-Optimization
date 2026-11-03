@@ -1,0 +1,38 @@
+{
+  "selected_best_model": "Linear Regression",
+  "selection_metric": "test_rmse",
+  "best_test_rmse": 98.89453957458423,
+  "run_mode": "full",
+  "training_timestamp": "2026-10-17T11:38:37.169223",
+  "target_variable": "DC_POWER_CORRECTED",
+  "dc_scale_correction_assumption": "Plant 1 DC power was divided by 10 based on observed ~0.098 AC/DC median ratio. Plant 2 DC power was preserved unaltered. This aligns both plants to ~0.9785 inverter conversion efficiency.",
+  "features": [
+    "IRRADIATION",
+    "AMBIENT_TEMPERATURE",
+    "MODULE_TEMPERATURE",
+    "TEMP_DIFF",
+    "IRR_X_MOD_TEMP",
+    "hour",
+    "minute",
+    "day_of_year",
+    "hour_sin",
+    "hour_cos",
+    "PLANT_ID_CODE",
+    "SOURCE_KEY_CODE"
+  ],
+  "split_dates": {
+    "train": "2020-05-15 to 2020-06-07",
+    "val": "2020-06-08 to 2020-06-12",
+    "test": "2020-06-13 to 2020-06-17"
+  },
+  "validation_metrics": {
+    "mae": 46.84132766634214,
+    "rmse": 85.85689367084345,
+    "r2": 0.9395197110702939
+  },
+  "test_metrics": {
+    "mae": 49.157175698608725,
+    "rmse": 98.89453957458423,
+    "r2": 0.9176488077435709
+  }
+}
