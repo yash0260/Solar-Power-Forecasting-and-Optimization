@@ -192,6 +192,8 @@ pytest tests/test_optimization.py -v
 
 The dashboard can be deployed instantly:
 - **Streamlit Community Cloud**: Connect this GitHub repository (`yash0260/Solar-Power-Forecasting-and-Optimization`) with entry file `streamlit_app.py`.
+- **Render Cloud**: 1-click deployment supported via `render.yaml`:
+  [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/yash0260/Solar-Power-Forecasting-and-Optimization)
 - **Docker / Cloud Run / Hugging Face Spaces**: Standard Python runtime with `streamlit run streamlit_app.py --server.port=8501 --server.address=0.0.0.0`.
 
 ---

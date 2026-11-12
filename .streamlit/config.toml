@@ -9,4 +9,3 @@ font = "sans serif"
 headless = true
 enableCORS = false
 enableXsrfProtection = false
-port = 8501
