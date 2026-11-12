@@ -30,3 +30,8 @@ Thumbs.db
 desktop.ini
 .system_generated/
 *.log
+
+# Local-only Documents & Scripts (not pushed to GitHub)
+*.pdf
+reports/Solar_Power_Project_Complete_Guide.html
+build_complete_project_pdf.py
