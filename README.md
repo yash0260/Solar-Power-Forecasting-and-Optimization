@@ -6,6 +6,7 @@
 [![XGBoost](https://img.shields.io/badge/XGBoost-2.0+-EB4034?logo=xgboost&logoColor=white)](https://xgboost.readthedocs.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+[![Download Complete Project PDF](https://img.shields.io/badge/Download-Complete%20Project%20PDF%20(12%20Pages)-red?logo=adobeacrobatreader&logoColor=white)](Solar_Power_Project_Complete_Guide.pdf)
 
 > **Final Year B.Tech Capstone Project**  
 > **Topic**: Machine Learning-Driven Solar Photovoltaic Generation Forecasting, Inverter Degradation Tracking, and Anomaly Detection with Interactive Web Analytics.
