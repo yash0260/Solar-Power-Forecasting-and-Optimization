@@ -47,6 +47,17 @@ def render():
     df      = load_clean_data()
 
     # ── KPIs ─────────────────────────────────────────────────────────────────
+    st.markdown("""
+    <style>
+    div[data-testid="stMetricValue"] *, div[data-testid="stMetricValue"] {
+        white-space: normal !important;
+        text-overflow: unset !important;
+        overflow: visible !important;
+        word-break: break-word !important;
+        font-size: 1.15rem !important;
+    }
+    </style>
+    """, unsafe_allow_html=True)
     total_loss = events["estimated_energy_loss_kwh"].sum()
     avg_dur    = events["duration_minutes"].mean()
     worst_inv  = events.groupby("SOURCE_KEY")["estimated_energy_loss_kwh"].sum().idxmax()

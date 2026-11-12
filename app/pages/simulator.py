@@ -121,6 +121,17 @@ def render():
         with g1:
             st.plotly_chart(_gauge(pred_kw, "Predicted DC Power"), use_container_width=True)
         with g2:
+            st.markdown("""
+            <style>
+            div[data-testid="stMetricValue"] *, div[data-testid="stMetricValue"] {
+                white-space: normal !important;
+                text-overflow: unset !important;
+                overflow: visible !important;
+                word-break: break-word !important;
+                font-size: 1.2rem !important;
+            }
+            </style>
+            """, unsafe_allow_html=True)
             k1, k2, k3 = st.columns([1.0, 1.15, 1.35])
             k1.metric("DC Power",    f"{pred_kw:.1f} kW")
             k2.metric("Energy (15 min)", f"{energy_kwh:.1f} kWh")
