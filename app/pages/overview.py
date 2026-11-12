@@ -47,7 +47,7 @@ def render():
     df = load_clean_data()
 
     # ── KPI row ───────────────────────────────────────────────────────────────
-    k1, k2, k3, k4, k5 = st.columns(5)
+    k1, k2, k3, k4, k5 = st.columns([1.35, 0.95, 1.15, 0.95, 1.05])
     best_rmse = meta["best_test_rmse"]
     best_r2   = meta["test_metrics"]["r2"]
     total_rows = len(df)

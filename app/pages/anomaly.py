@@ -51,11 +51,11 @@ def render():
     avg_dur    = events["duration_minutes"].mean()
     worst_inv  = events.groupby("SOURCE_KEY")["estimated_energy_loss_kwh"].sum().idxmax()
 
-    k1, k2, k3, k4 = st.columns(4)
+    k1, k2, k3, k4 = st.columns([0.85, 1.15, 1.0, 1.4])
     k1.metric("Total Events", len(events), "All in Plant 2")
     k2.metric("Total Est. Loss", f"{total_loss/1000:.1f} MWh", "DC energy (includes training data)")
     k3.metric("Avg Event Duration", f"{avg_dur:.0f} min")
-    k4.metric("Worst Inverter", worst_inv[:14], "by event loss")
+    k4.metric("Worst Inverter", worst_inv, "by event loss")
 
     st.divider()
 

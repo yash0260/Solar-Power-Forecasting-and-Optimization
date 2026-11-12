@@ -121,7 +121,7 @@ def render():
         with g1:
             st.plotly_chart(_gauge(pred_kw, "Predicted DC Power"), use_container_width=True)
         with g2:
-            k1, k2, k3 = st.columns(3)
+            k1, k2, k3 = st.columns([1.0, 1.15, 1.35])
             k1.metric("DC Power",    f"{pred_kw:.1f} kW")
             k2.metric("Energy (15 min)", f"{energy_kwh:.1f} kWh")
             k3.metric("Model",       meta["selected_best_model"])

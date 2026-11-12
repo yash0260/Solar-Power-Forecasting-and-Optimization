@@ -34,14 +34,61 @@ html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
 
 /* metric cards */
 [data-testid="metric-container"] {
-    background: rgba(255,255,255,0.04);
-    border: 1px solid rgba(245,158,11,0.2);
-    border-radius: 12px;
-    padding: 16px;
-    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.04) !important;
+    border: 1px solid rgba(245,158,11,0.2) !important;
+    border-radius: 12px !important;
+    padding: 12px 14px !important;
+    backdrop-filter: blur(10px) !important;
+    overflow: visible !important;
+    min-width: 0 !important;
 }
-[data-testid="metric-container"] label { color: #94a3b8 !important; font-size: 0.75rem !important; }
-[data-testid="metric-container"] [data-testid="metric-value"] { color: #f8fafc !important; }
+
+[data-testid="metric-container"] label,
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] > div,
+[data-testid="stMetricLabel"] label {
+    color: #94a3b8 !important;
+    font-size: 0.78rem !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+}
+
+/* metric values - NEVER TRUNCATE, allow word wrap, responsive font size */
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] > div,
+[data-testid="stMetricValue"] span,
+div[data-testid="stMetricValue"],
+div[data-testid="stMetricValue"] > div,
+[data-testid="metric-container"] [data-testid="stMetricValue"],
+[data-testid="metric-container"] [data-testid="stMetricValue"] > div {
+    color: #f8fafc !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+    overflow-wrap: break-word !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    font-size: clamp(1.05rem, 1.35vw, 1.4rem) !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+}
+
+/* metric deltas / subtext - NEVER TRUNCATE */
+[data-testid="stMetricDelta"],
+[data-testid="stMetricDelta"] > div,
+[data-testid="stMetricDelta"] svg,
+div[data-testid="stMetricDelta"],
+div[data-testid="stMetricDelta"] > div,
+[data-testid="metric-container"] [data-testid="stMetricDelta"],
+[data-testid="metric-container"] [data-testid="stMetricDelta"] > div {
+    white-space: normal !important;
+    word-break: break-word !important;
+    overflow-wrap: break-word !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    font-size: 0.75rem !important;
+    line-height: 1.2 !important;
+}
 
 /* section headers */
 h1 { color: #f8fafc !important; font-weight: 800 !important; }
